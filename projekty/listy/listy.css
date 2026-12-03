@@ -1,0 +1,103 @@
+html {
+    font-size: 16px;
+}
+
+body {
+    background-color: steelblue;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+main {
+    width: 75%;
+    background-color: aliceblue;
+    margin: 30px;
+    font-size: 1.1rem;
+}
+
+nav {
+    width: 25%;
+    font-size: 0.85rem;
+    background-color: lightsteelblue;
+    align-self: flex-start;
+    margin: 30px 30px 0 0;
+}
+
+nav a {
+    text-decoration: none;
+    color: black;
+}
+
+nav a:hover {
+    background-color: aliceblue;
+}
+
+h1, h2, header p {
+    color: navy;
+}
+
+header {
+    padding-top: 20px;
+}
+
+header p {
+    font-size: 2rem;
+    line-height: 1.2em;
+    margin: 0 0 0 45px;
+    padding: 0;
+    text-shadow: 
+        -1px -1px 1px rgba(109, 190, 236, 0.7),
+        1px  1px 1px rgba(0, 0, 0, 0.3); 
+    /* text-shadow: -2px 2px 4px rgba(0, 0, 0, 0.5); */
+}
+
+h1 {
+    font-size: 140%;
+    line-height: 1em;
+    border-bottom: 1px solid navy;
+    margin-left: 15px;
+    margin-right: 15px;
+}
+
+h2 {
+    font-size: 140%;
+    line-height: 1.2em;
+    border-bottom: 1px solid navy;
+    margin-left: 15px;
+    margin-right: 15px;
+}
+
+#kolumny {
+    float: left;
+    display: flex;
+    flex-direction: row-reverse;
+    gap: 20px;
+}
+
+nav a {
+    display: block;
+    margin: 15px;
+}
+
+
+main p {
+    margin: 15px;
+}
+
+@media screen and (max-width: 800px) {
+    #kolumny {
+        display: flex;
+        flex-direction: column;
+    }
+
+    nav, main {
+        width: 90%;
+    }
+
+    nav {
+        margin: 30px 30px 0 30px;
+    }
+
+    html {
+        font-size: 0.95rem;
+    }
+}
