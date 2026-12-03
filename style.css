@@ -3,15 +3,10 @@ html, body {
     padding: 0;
 }
 
-html, body, body * {
-    font-family: Georgia, serif !important;
-}
-
 body {
     min-height: 100vh;
     background-color: #FDE7F2;
     color: #E4007C;
-    font-family: Georgia, serif;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -97,9 +92,18 @@ a:hover {
 
 .projekty {
     font-size: 1.1em;
+    font-family: Georgia, serif !important;
     display: block;
     color: black;
     text-decoration: none;
     border-bottom: groove #E4007C;
     margin-bottom: 10px; 
+}
+
+html {
+    font-family: Georgia, serif;
+}
+
+body, body * {
+    font-family: inherit !important;
 }
