@@ -1,0 +1,100 @@
+html, body {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    min-height: 100vh;
+    background-color: #FDE7F2;
+    color: #E4007C;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+h1 {
+    margin-bottom: 5px;
+}
+
+h2 {
+    margin-bottom: 35px;
+}
+
+.container {
+    position: relative;
+    width: 600px;
+    height: 630px;
+}
+
+.content {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+}
+
+/* Ozdobne narożniki */
+.corner {
+    position: absolute;
+    width: 300px;
+    height: auto;
+}
+
+/* Lewy górny */
+.top-left {
+    top: 0;
+    left: 0;
+    transform: rotate(90deg);
+}
+
+/* Prawy górny */
+.top-right {
+    top: 0;
+    right: 0;
+    transform: rotate(180deg);
+}
+
+/* Lewy dolny */
+.bottom-left {
+    bottom: 0;
+    left: 0;
+}
+
+/* Prawy dolny */
+.bottom-right {
+    bottom: 0;
+    right: 0;
+    transform: rotate(-90deg);
+}
+
+#jednorozec {
+    box-shadow: 0 0 6px 1px rgba(0, 0, 0, 0.05);
+    clip-path: inset(0 -6px -6px 0);
+}
+
+a {
+    text-decoration: color(#E4007C);
+    color: #E4007C;
+    display: inline-block;
+    transition: transform 0.1s ease;
+}
+
+a:hover {
+    transform: scale(1.1);
+}
+
+@media (max-height: 400px) {
+    .content {
+        top: 45%;
+    }
+}
+
+.projekty {
+    font-size: 1.1em;
+    display: block;
+    color: black;
+    text-decoration: none;
+    border-bottom: groove #E4007C;
+    margin-bottom: 10px; 
+}
