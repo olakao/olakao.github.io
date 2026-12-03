@@ -22,3 +22,9 @@ a {
 a:hover {
     transform: scale(1.05);
 }
+
+@media (max-width: 800px) {
+    body {
+        padding: 3px;
+    }
+}
