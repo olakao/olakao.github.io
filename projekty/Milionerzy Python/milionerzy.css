@@ -11,7 +11,7 @@ body {
 }
 
 img {
-    width: 70%;
+    width: 800px;
     display: block;
     margin: 30px auto 0 auto;
 }
@@ -24,4 +24,10 @@ a {
 
 a:hover {
     transform: scale(1.02);
+}
+
+@media (max-width: 800px) {
+    img {
+        width: 100%;
+    }
 }
