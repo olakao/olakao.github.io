@@ -90,6 +90,12 @@ a:hover {
     }
 }
 
+@media (max-width: 400px) {
+    .corner {
+        width: 195px;
+    }
+}
+
 .projekty {
     font-size: 1.1em;
     font-family: Georgia, serif !important;
