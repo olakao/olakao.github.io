@@ -1,0 +1,55 @@
+body {
+    color:#444;
+    font-family: Georgia, serif;
+    background-color: hsl(123, 47%, 98%);
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+h1 {
+    color: #222D23;
+}
+
+.skriny {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+
+img {
+    display: block;
+    margin: 30px auto 0 auto;
+    border: white solid 1px;
+}
+
+#skrin1 {
+    width: 900px;
+}
+
+#skrin2 {
+    width: 500px;
+}
+
+a {
+    transition: transform 0.5s ease;
+    margin-bottom: 20px;
+}
+
+a:hover {
+    transform: scale(1.02);
+}
+
+@media (max-width: 1300px) {
+    img {
+        width: 100%;
+    }
+
+    .skriny {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+    }
+}
