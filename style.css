@@ -43,28 +43,28 @@ h2 {
 
 /* Lewy górny */
 .top-left {
-    top: 0;
-    left: 0;
+    top: 12px;
+    left: 12px;
     transform: rotate(90deg);
 }
 
 /* Prawy górny */
 .top-right {
-    top: 0;
-    right: 0;
+    top: 12px;
+    right: 12px;
     transform: rotate(180deg);
 }
 
 /* Lewy dolny */
 .bottom-left {
-    bottom: 0;
-    left: 0;
+    bottom: 12px;
+    left: 12px;
 }
 
 /* Prawy dolny */
 .bottom-right {
-    bottom: 0;
-    right: 0;
+    bottom: 12px;
+    right: 12px;
     transform: rotate(-90deg);
 }
 
@@ -90,9 +90,9 @@ a:hover {
     }
 }
 
-@media (max-width: 400px) {
+@media (max-width: 600px) {
     .corner {
-        width: 195px;
+        width: 220px;
     }
 }
 
