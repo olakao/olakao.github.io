@@ -27,6 +27,7 @@ p {
 img {
     display: block;
     margin: 30px auto 0 auto;
+    border: white solid 1px;
 }
 
 #skrin1 {
